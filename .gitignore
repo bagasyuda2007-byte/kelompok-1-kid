@@ -1,0 +1,16 @@
+# Kunci rahasia: jangan pernah diunggah
+kunci_privat.pem
+*private*
+*privat*
+*secret*
+*SECRET*
+
+# File hasil enkripsi dan paket
+*.enc
+*.paket
+*.gpg
+
+# File sistem
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
